@@ -142,4 +142,3 @@ docker compose logs -f massist
 ```
 
 Each successful turn logs the request and case IDs, stage times, server total, and input byte count. When playback begins, a second line logs the browser stop-to-playback total. Transcript, translation, API key, and voice bytes are not logged.
-

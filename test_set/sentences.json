@@ -1,0 +1,72 @@
+[
+  {
+    "id": "T01",
+    "category": "names and time",
+    "prompt": "Kal subah das baje meeting hai, Rahul ko bata dena.",
+    "note": "Speak naturally; focus on the name and time.",
+    "reference_translation": "There is a meeting tomorrow morning at ten. Please let Rahul know."
+  },
+  {
+    "id": "T02",
+    "category": "amount",
+    "prompt": "Teen sau pachaas rupaye ka bill UPI se bhej dena.",
+    "note": "Say the amount clearly.",
+    "reference_translation": "Please send the bill for three hundred and fifty rupees by UPI."
+  },
+  {
+    "id": "T03",
+    "category": "mixed language",
+    "prompt": "Priya said ki client will join the call after lunch, around two fifteen.",
+    "note": "Keep the English phrases code-switched as spoken.",
+    "reference_translation": "Priya said that the client will join the call after lunch, around two fifteen."
+  },
+  {
+    "id": "T04",
+    "category": "date and instruction",
+    "prompt": "Aaj se project ki deadline 30 December kar do, but tell the design team first.",
+    "note": "Preserve the date and the order of the instruction.",
+    "reference_translation": "Move the project deadline to December thirtieth starting today, but tell the design team first."
+  },
+  {
+    "id": "T05",
+    "category": "number contrast",
+    "prompt": "Mujhe teen sau pachaas nahi, teen hazaar pachaas rupaye chahiye.",
+    "note": "Emphasize the correction between the two amounts.",
+    "reference_translation": "I need three thousand and fifty rupees, not three hundred and fifty."
+  },
+  {
+    "id": "T06",
+    "category": "places and numbers",
+    "prompt": "Train platform number chhe par aa rahi hai; please don't wait near gate twelve.",
+    "note": "Keep the platform and gate numbers distinct.",
+    "reference_translation": "The train is arriving at platform six; please do not wait near gate twelve."
+  },
+  {
+    "id": "T07",
+    "category": "name and location",
+    "prompt": "Arjun, can you book a cab from Bengaluru airport to Koramangala? Traffic heavy hai.",
+    "note": "Speak the place names clearly.",
+    "reference_translation": "Arjun, can you book a cab from Bengaluru airport to Koramangala? Traffic is heavy."
+  },
+  {
+    "id": "T08",
+    "category": "health vocabulary",
+    "prompt": "Doctor ne kaha medicine raat ko khane ke baad lena, aur dose skip mat karna.",
+    "note": "Keep the instruction and timing intact.",
+    "reference_translation": "The doctor said to take the medicine at night after eating, and not to skip a dose."
+  },
+  {
+    "id": "T09",
+    "category": "background noise",
+    "prompt": "Aaj bahut shor hai, lekin meeting chaar tees par shuru hogi. Notes pehle bhej dena.",
+    "note": "Say it once in a normal voice, then repeat with light room noise if convenient.",
+    "reference_translation": "It is very noisy today, but the meeting will start at four thirty. Please send the notes beforehand."
+  },
+  {
+    "id": "T10",
+    "category": "pause mid-sentence",
+    "prompt": "Aaj bahut shor hai — lekin meeting chaar tees par shuru hogi, please notes pehle bhej dena.",
+    "note": "Pause for about one and a half seconds at the dash; do not say the dash aloud.",
+    "reference_translation": "It is very noisy today, but the meeting will start at four thirty. Please send the notes beforehand."
+  }
+]
